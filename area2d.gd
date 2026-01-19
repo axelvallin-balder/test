@@ -11,4 +11,4 @@ func _process(delta):
 	pass
 	
 func  test():
-	return 10
+	return 30
